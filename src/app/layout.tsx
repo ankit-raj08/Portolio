@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Plus_Jakarta_Sans, Playfair_Display, Caveat } from 'next/font/google';
 import { EditorialCursor } from '@/components/EditorialCursor';
+import { DynamicTitle } from '@/components/DynamicTitle';
 import '../styles/globals.css';
 
 const sans = Plus_Jakarta_Sans({
@@ -39,6 +40,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${sans.variable} ${serif.variable} ${handwriting.variable}`}>
       <body>
+        <DynamicTitle />
         <EditorialCursor />
         {children}
       </body>

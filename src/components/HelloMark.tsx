@@ -28,6 +28,14 @@ export function HelloMark({ reducedMotion }: HelloMarkProps) {
   const [index, setIndex] = useState(0);
 
   useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const isTouchOrMobile = window.matchMedia('(hover: none), (max-width: 767px)').matches;
+    if (isTouchOrMobile) {
+      setIsHovered(true);
+    }
+  }, []);
+
+  useEffect(() => {
     if (!isHovered) {
       setIndex(0);
       return;
@@ -52,6 +60,11 @@ export function HelloMark({ reducedMotion }: HelloMarkProps) {
       className="hero-hello-wrap"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
+      onClick={() => {
+        if (typeof window !== 'undefined' && window.matchMedia('(hover: none)').matches) {
+          setIsHovered((prev) => !prev);
+        }
+      }}
       onFocus={() => setIsHovered(true)}
       onBlur={() => setIsHovered(false)}
       tabIndex={0}

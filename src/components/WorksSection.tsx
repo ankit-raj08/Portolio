@@ -204,6 +204,16 @@ export function WorksSection({ reducedMotion }: WorksSectionProps) {
                 <h3 className="works-card-name">{item.name}</h3>
                 <span className="works-card-domain">{item.domain} ↗</span>
               </div>
+              <div className="works-card-mobile-details">
+                <p className="works-card-mobile-desc">{item.description}</p>
+                <ul className="works-detail-stack" aria-label="Technologies used">
+                  {item.stack.map((tech) => (
+                    <li key={tech} className="works-detail-tag">
+                      {tech}
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </a>
           ))}
 

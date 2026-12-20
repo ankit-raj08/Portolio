@@ -30,6 +30,9 @@ export function SnakeHeading({
 
   useEffect(() => {
     if (reducedMotion) return;
+    if (typeof window !== 'undefined' && window.matchMedia('(max-width: 959px)').matches) {
+      return;
+    }
 
     const section = triggerRef.current;
     const heading = headingRef.current;
