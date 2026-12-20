@@ -48,7 +48,7 @@ export function HeroCharacter({ pointer, reducedMotion }: HeroCharacterProps) {
     <div className="hero-character-wrap">
       <div ref={frameRef} className="hero-avatar-stage">
         <Image
-          src="/images/ankit-portrait-studio.jpg"
+          src="/images/ankit-portrait-studio-v2.jpg"
           alt="Monochrome editorial studio portrait of Ankit"
           width={512}
           height={512}

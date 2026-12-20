@@ -26,7 +26,7 @@ const handwriting = Caveat({
 });
 
 export const metadata: Metadata = {
-  title: 'Ankit — One Mind. Many Ways to Create.',
+  title: 'Ankit Raj | Software Developer & Digital Creator',
   description:
     'Personal creative portfolio of Ankit: software engineering (Lazy Codes) and visual storytelling (In Pixels).',
 };
